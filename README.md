@@ -161,4 +161,4 @@ Every push runs shellcheck, `py_compile` and the unit tests (Python 3.12 and 3.1
 
 © 2026 Vinay Bhandari and Shikumi Labs. All rights reserved.
 
-This is not open-source software. See [LICENSE](https://github.com/vbhandari/shikumi-linux-labs/blob/main/LICENSE). The repository is public so learners can clone it; no rights to reuse or redistribute are granted.
+This is not open-source software. See [LICENSE](https://github.com/vbhandari/shikumi-linux-labs/blob/main/LICENSE). The repository is public; anyone may clone it and use the labs for learning, free of charge. No rights to reuse, redistribute, or use commercially are granted.
